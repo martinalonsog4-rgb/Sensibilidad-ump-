@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Generador Sensibilidad FF</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<style>
+body {
+  font-family: Arial, sans-serif;
+  background: #0f172a;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+.card {
+  background: #1e293b;
+  border-radius: 15px;
+  padding: 20px;
+  max-width: 400px;
+  margin: auto;
+}
+button {
+  background: #22c55e;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  border-radius: 10px;
+}
+.result {
+  margin-top: 15px;
+  text-align: left;
+}
+</style>
+</head>
+<body>
+
+<div class="card">
+  <h2>🔥 Sensibilidad Free Fire</h2>
+  <button onclick="generate()">Generar</button>
+  <div class="result" id="result"></div>
+</div>
+
+<script>
+function generate() {
+  document.getElementById("result").innerHTML = `
+  <b>General:</b> 95<br>
+  <b>Punto rojo:</b> 90<br>
+  <b>Mira x2:</b> 85<br>
+  <b>Mira x4:</b> 75<br>
+  <b>AWM:</b> 60<br>
+  `;
+}
+</script>
+
+</body>
+</html>
